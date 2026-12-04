@@ -2,7 +2,7 @@ manifestVersion: 1
 id: prisma-aurora
 category: files
 name: Aurora Server Manager
-version: "1.0.208"
+version: "1.0.221"
 tagline: Controlla e gestisci Aurora Server sul tuo Umbrel
 icon: https://raw.githubusercontent.com/RobyCek/aurora-umbrel-store/main/prisma-aurora/icona.png
 description: >-
@@ -34,12 +34,11 @@ description: >-
 
   Fuori casa il server si raggiunge con l'app Tailscale di Umbrel.
 releaseNotes: >-
-  Aggiorna Aurora Server e Server Manager alla versione 1.0.208. Nuova carta
-  «Assistenza Aurora» nel Server Manager: il server condivide con
-  l'assistenza solo lo stato (semafori, versione, spazio e data dell'ultimo
-  backup, mai nomi, documenti o testi) e la condivisione si spegne con una
-  spunta. Aggiornamenti automatici di Aurora per Mac e varie correzioni.
-  Dati, documenti e configurazioni restano protetti.
+  Aggiorna Aurora Server e l'agente ristretto alla versione 1.0.221.
+  Migliora la condivisione dei modelli Newsletter tra dispositivi e aggiorna
+  i componenti di sicurezza dell'agente. Il modulo Zero Carta utilizza
+  l'immagine completa di Tika, con gli strumenti OCR previsti.
+  Dati, documenti, configurazioni, backup e moduli facoltativi sono conservati.
 
 developer: Prisma Informatica s.a.s.
 website: https://www.xprisma.it

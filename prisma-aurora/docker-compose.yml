@@ -68,7 +68,7 @@ services:
       start_period: 10m
 
   server:
-    image: ghcr.io/robycek/aurora-server-private:1.0.208@sha256:5ad988ca224553bb9aecd3f0f43028d61458df72b030e6edb95b66e47aad6768
+    image: ghcr.io/robycek/aurora-server-private:1.0.221@sha256:5864245ac8bb7ccf5b729a75edd970ceef9999b567e2fc646d88fe3904eb8861
     restart: on-failure
     init: true
     read_only: true
@@ -141,7 +141,7 @@ services:
   ai_worker:
     # Stessa immagine del server: contiene il worker e tutte le dipendenze
     # Python gia' verificate. Non espone alcuna porta pubblica.
-    image: ghcr.io/robycek/aurora-server-private:1.0.208@sha256:5ad988ca224553bb9aecd3f0f43028d61458df72b030e6edb95b66e47aad6768
+    image: ghcr.io/robycek/aurora-server-private:1.0.221@sha256:5864245ac8bb7ccf5b729a75edd970ceef9999b567e2fc646d88fe3904eb8861
     profiles: ["intelligenza_locale"]
     restart: on-failure
     init: true
@@ -171,7 +171,7 @@ services:
     # Estrazione del testo e OCR di Zero Carta. Come l'Intelligenza locale
     # non parte con l'app: la installa il Server Manager («Installa sul
     # server»). L'immagine contiene sia linux/amd64 sia linux/arm64.
-    image: docker.io/apache/tika:3.3.1.0@sha256:90b7fa1dc018434075fce9e1d9b88b1e3d0ea6979d0cf86e116c79a8073ae973
+    image: docker.io/apache/tika:3.3.1.0-full@sha256:d8e6ed96260ad89307a93195a1b856102987a818ac648502f8efbaf313d32470
     profiles: ["zero_carta"]
     restart: on-failure
     networks:
@@ -183,7 +183,7 @@ services:
     # Stessa immagine del server: prenota nel database le lavorazioni dei
     # documenti (OCR, PDF/A, Intelligenza). I documenti restano nel
     # database Aurora, quindi non serve una cartella propria.
-    image: ghcr.io/robycek/aurora-server-private:1.0.208@sha256:5ad988ca224553bb9aecd3f0f43028d61458df72b030e6edb95b66e47aad6768
+    image: ghcr.io/robycek/aurora-server-private:1.0.221@sha256:5864245ac8bb7ccf5b729a75edd970ceef9999b567e2fc646d88fe3904eb8861
     profiles: ["zero_carta"]
     restart: on-failure
     init: true
@@ -308,7 +308,7 @@ services:
         done
 
   manager_agent:
-    image: ghcr.io/robycek/aurora-server-manager-agent:1.0.208@sha256:3c6104da121afa860fb4bff5289cc4d8822f570b6e4ed10661952393661f7997
+    image: ghcr.io/robycek/aurora-server-manager-agent:1.0.221@sha256:61d04302b3f4cf2e9397577c7a2eaec6a125e7e45fea58781db0b46d038fe762
     restart: on-failure
     user: "0:10001"
     read_only: true
