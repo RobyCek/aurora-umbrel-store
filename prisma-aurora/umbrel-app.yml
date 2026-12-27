@@ -2,7 +2,7 @@ manifestVersion: 1
 id: prisma-aurora
 category: files
 name: Aurora Server Manager
-version: "1.0.272"
+version: "1.0.273"
 tagline: Controlla e gestisci Aurora Server sul tuo Umbrel
 icon: https://raw.githubusercontent.com/RobyCek/aurora-umbrel-store/main/prisma-aurora/icona.png
 description: >-
@@ -34,10 +34,10 @@ description: >-
 
   Fuori casa il server si raggiunge con l'app Tailscale di Umbrel.
 releaseNotes: >-
-  Aggiorna Aurora Server e il suo agente del Manager alla versione 1.0.272.
-  Ogni server si collega ad Aurora Account con un nome proprio: un altro server
-  non può più scollegarne la licenza. Se il collegamento cade, Aurora lo dice e
-  permette di ricollegarlo con la password dell'Account.
+  Aggiorna Aurora Server e il suo agente del Manager alla versione 1.0.273.
+  Quando una Persona cambia Azienda si sposta soltanto la sua cartella, mai
+  quella dell'Azienda. Se Dropbox risponde in ritardo, Aurora controlla com'è
+  finito lo spostamento prima di aggiornare i collegamenti.
   Su Umbrel l'aggiornamento resta quello del negozio.
   Dati, documenti, configurazioni, backup e moduli facoltativi sono conservati.
 
