@@ -2,7 +2,7 @@ manifestVersion: 1
 id: prisma-aurora
 category: files
 name: Aurora Server Manager
-version: "1.0.277"
+version: "1.0.282"
 tagline: Controlla e gestisci Aurora Server sul tuo Umbrel
 icon: https://raw.githubusercontent.com/RobyCek/aurora-umbrel-store/main/prisma-aurora/icona.png
 description: >-
@@ -34,10 +34,10 @@ description: >-
 
   Fuori casa il server si raggiunge con l'app Tailscale di Umbrel.
 releaseNotes: >-
-  Aggiorna Aurora Server e il suo agente del Manager alla versione 1.0.277.
-  Collegamenti e recapiti tolti da una scheda spariscono anche dagli altri
-  dispositivi. L'Intelligenza del server risponde prima a chi sta aspettando e
-  non ricomincia da capo i lavori lunghi.
+  Aggiorna Aurora Server e il suo agente del Manager alla versione 1.0.282.
+  Le caselle Google si collegano senza scrivere credenziali a mano. Le foto dei
+  modelli stanno in una cartella sola e quelle sparite si ritrovano. È il server
+  da usare con Aurora 1.3.2151.
   Su Umbrel l'aggiornamento resta quello del negozio.
   Dati, documenti, configurazioni, backup e moduli facoltativi sono conservati.
 

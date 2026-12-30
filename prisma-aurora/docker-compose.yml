@@ -68,7 +68,7 @@ services:
       start_period: 10m
 
   server:
-    image: ghcr.io/robycek/aurora-server-private:1.0.277@sha256:ee04513f167dab7ceebceb957102ba77a9368fa0324d278dca61ce29f1c1f050
+    image: ghcr.io/robycek/aurora-server-private:1.0.282@sha256:e9bcf729acf0148f74c63e1cdd142fe8729796406cb5f31c4530f3f19b0ef655
     restart: on-failure
     init: true
     read_only: true
@@ -141,7 +141,7 @@ services:
   ai_worker:
     # Stessa immagine del server: contiene il worker e tutte le dipendenze
     # Python gia' verificate. Non espone alcuna porta pubblica.
-    image: ghcr.io/robycek/aurora-server-private:1.0.277@sha256:ee04513f167dab7ceebceb957102ba77a9368fa0324d278dca61ce29f1c1f050
+    image: ghcr.io/robycek/aurora-server-private:1.0.282@sha256:e9bcf729acf0148f74c63e1cdd142fe8729796406cb5f31c4530f3f19b0ef655
     profiles: ["intelligenza_locale"]
     restart: on-failure
     init: true
@@ -183,7 +183,7 @@ services:
     # Stessa immagine del server: prenota nel database le lavorazioni dei
     # documenti (OCR, PDF/A, Intelligenza). I documenti restano nel
     # database Aurora, quindi non serve una cartella propria.
-    image: ghcr.io/robycek/aurora-server-private:1.0.277@sha256:ee04513f167dab7ceebceb957102ba77a9368fa0324d278dca61ce29f1c1f050
+    image: ghcr.io/robycek/aurora-server-private:1.0.282@sha256:e9bcf729acf0148f74c63e1cdd142fe8729796406cb5f31c4530f3f19b0ef655
     profiles: ["zero_carta"]
     restart: on-failure
     init: true
@@ -308,7 +308,7 @@ services:
         done
 
   manager_agent:
-    image: ghcr.io/robycek/aurora-server-manager-agent:1.0.277@sha256:7fee3af96c0f51595528fd30cd9f086b68b28f4d40b8a606b4cb281ba2730574
+    image: ghcr.io/robycek/aurora-server-manager-agent:1.0.282@sha256:7fee3af96c0f51595528fd30cd9f086b68b28f4d40b8a606b4cb281ba2730574
     restart: on-failure
     user: "0:10001"
     read_only: true
